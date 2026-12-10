@@ -9,7 +9,7 @@
 export const site = {
   // Used for canonical URLs. Change it if you add a custom domain,
   // and update the same URL in index.html.
-  url: "https://bensonmogambi.vercel.app",
+  url: "https://bensonmogambi.pages.dev",
 };
 
 export const profile = {

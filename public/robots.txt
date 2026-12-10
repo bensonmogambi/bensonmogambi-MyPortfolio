@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bensonmogambi.vercel.app/sitemap.xml
+Sitemap: https://bensonmogambi.pages.dev/sitemap.xml

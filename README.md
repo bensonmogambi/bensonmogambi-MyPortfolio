@@ -1,6 +1,6 @@
 # Benson Mogambi: Portfolio
 
-Personal site built with React, Vite and Tailwind CSS v4. It's prerendered to static HTML and deploys to Vercel.
+Personal site built with React, Vite and Tailwind CSS v4. It's prerendered to static HTML and deploys to Cloudflare Pages.
 
 ## Quick start
 
@@ -25,8 +25,13 @@ cv: "/benson-mogambi-cv.pdf", // put the PDF in /public, or paste a link
 
 ## Deploy
 
-1. Push to GitHub and import the repo in Vercel. It detects Vite automatically.
-2. If Vercel gives you a URL other than `https://bensonmogambi.vercel.app`, replace it in `index.html`, `public/robots.txt`, `public/sitemap.xml` and `src/data/content.js`. Social previews need this absolute URL to be correct.
+1. In the Cloudflare dashboard, go to Workers & Pages > Create > Pages > Connect to Git and pick this repo. Name the project `bensonmogambi` so the site is served at `https://bensonmogambi.pages.dev`.
+   - Framework preset: None
+   - Build command: `npm run build`
+   - Build output directory: `dist`
+   - Environment variable: `NODE_VERSION` = `22`
+   Every push to `main` then redeploys automatically. Security and cache headers come from `public/_headers`.
+2. If the site ends up at a different URL, replace `https://bensonmogambi.pages.dev` in `index.html`, `public/robots.txt`, `public/sitemap.xml` and `src/data/content.js`. Social previews need this absolute URL to be correct.
 3. Check the preview card with [LinkedIn Post Inspector](https://www.linkedin.com/post-inspector/).
 
 ## Images

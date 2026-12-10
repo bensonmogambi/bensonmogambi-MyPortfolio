@@ -1,5 +1,8 @@
 node_modules
 dist
 .vercel
+.wrangler
+dist-ssr
+*.stackdump
 *.local
 .DS_Store
