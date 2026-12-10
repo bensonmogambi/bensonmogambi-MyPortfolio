@@ -99,8 +99,7 @@ export default function Contact() {
 
       <footer className="mt-24 border-t border-line pt-6 text-xs leading-relaxed text-subtle">
         <p>
-          Designed and built by {profile.name} in {profile.location}. React, Vite and Tailwind CSS,
-          set in Space Grotesk and Inter.
+          Designed and built by {profile.name}.
         </p>
         <p className="mt-1" suppressHydrationWarning>© {new Date().getFullYear()} {profile.name}</p>
       </footer>
